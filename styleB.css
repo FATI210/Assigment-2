@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.box {
+    width: 100px;
+    height: 150px;
+    background: #eeeff2;
+    border-left: 10px dotted #D0D0FF;
+    box-sizing: border-box;
+    margin-right: 10px;
+    font-size: 40px;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.box:hover {
+    cursor: pointer;
+    background: yellow;
+    color: goldenrod;
+}
+
+/* bottom-right F box */
+.box.f {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    margin: 0;
+}
